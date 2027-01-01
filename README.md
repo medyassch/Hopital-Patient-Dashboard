@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard for hospital activity monitoring, built from patient, appointment, doctor, treatment and billing data, with a SQL database layer and a documented dataset.
 
-![Dashboard overview](Screenshots/dashboard.png)
+![Dashboard overview](Screenshots/dashboard.jfif)
 
 ## Project overview
 
