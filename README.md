@@ -42,7 +42,7 @@ Hospital-Patient-Dashboard/
 │   └── Hospital Dashboard.pbix
 │
 ├── Screenshots/
-│   └── dashboard.png
+│   └── dashboard.jfif
 │
 ├── Documentation/
 │   └── Data_Dictionary.md
@@ -78,7 +78,7 @@ The fields of each file are described in the [data dictionary](Documentation/Dat
 - Treatment activity
 - Billing indicators
 
-A preview of the dashboard is available in `Screenshots/dashboard.png`.
+A preview of the dashboard is available in `Screenshots/dashboard.jfif`.
 
 ## Documentation
 
@@ -89,7 +89,7 @@ A preview of the dashboard is available in `Screenshots/dashboard.png`.
 1. Browse the source data in the `Dataset/` folder.
 2. Run `SQL/hospital_database.sql` in your SQL database to create the hospital database structure.
 3. Open `PowerBI/Hospital Dashboard.pbix` with **Power BI Desktop** to explore the interactive dashboard.
-4. Check `Screenshots/dashboard.png` for a quick preview without opening the report.
+4. Check `Screenshots/dashboard.jfif` for a quick preview without opening the report.
 
 ## Author
 
